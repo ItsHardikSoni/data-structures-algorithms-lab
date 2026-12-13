@@ -11,7 +11,17 @@ Learn by exploring standalone examples of classic algorithms, data structures, a
 ![Subject](https://img.shields.io/badge/subject-DSA-7b61ff?style=flat)
 ![Beginner Friendly](https://img.shields.io/badge/level-beginner%20friendly-brightgreen?style=flat)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
-
+![GitHub Repo Size](https://img.shields.io/github/repo-size/ItsHardikSoni/dsa-lab-programs)
+![GitHub Last Commit](https://img.shields.io/github/last-commit/ItsHardikSoni/dsa-lab-programs)
+![GitHub Contributors](https://img.shields.io/github/contributors/ItsHardikSoni/dsa-lab-programs)
+![GitHub Stars](https://img.shields.io/github/stars/ItsHardikSoni/dsa-lab-programs?style=flat)
+![GitHub Forks](https://img.shields.io/github/forks/ItsHardikSoni/dsa-lab-programs?style=flat)
+![GitHub Issues](https://img.shields.io/github/issues/ItsHardikSoni/dsa-lab-programs)
+![Data Structures](https://img.shields.io/badge/Data%20Structures-Algorithms-blue?style=for-the-badge)
+![Algorithms](https://img.shields.io/badge/Algorithms-Implementation-orange?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Active-success?style=flat-square)
+![Learning](https://img.shields.io/badge/Purpose-Learning-blue?style=flat-square)
+![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen?style=flat-square)
 
 </div>
 
