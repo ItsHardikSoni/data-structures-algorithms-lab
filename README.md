@@ -1,28 +1,50 @@
-# Data Structures and Algorithms Lab
+<div align="center">
 
-A collection of small, standalone C programs demonstrating common data structures, algorithms, and expression conversions. These examples are intended for learning and practice.
+# 🧠 Data Structures & Algorithms Lab
 
-## Requirements
+### Small C programs. Big ideas.
 
-- A C compiler such as GCC or Clang
-- A terminal
+Learn by exploring standalone examples of classic algorithms, data structures, and expression evaluation.
 
-Compile and run any program from the repository directory:
+![Language](https://img.shields.io/badge/language-C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-2ea44f?style=for-the-badge)
+![Subject](https://img.shields.io/badge/subject-DSA-7b61ff?style=for-the-badge)
+![Beginner Friendly](https://img.shields.io/badge/level-beginner%20friendly-brightgreen?style=for-the-badge)
 
-```sh
-gcc BubbleSort.c -o BubbleSort
-./BubbleSort
-```
+</div>
 
-Replace `BubbleSort.c` with the source file you want to run. Each program has its own `main` function, so compile one source file at a time.
+---
 
-## Programs and sample output
+## ✨ What's inside?
 
-The examples below show representative inputs and outputs. Text entered by the user is shown after the program's prompt. Interactive menus and prompts may vary slightly by terminal.
+- **Sorting and algorithms** — sorting, Fibonacci, factorial, and Tower of Hanoi
+- **Data structures** — linked lists, stacks, and queues
+- **Expressions** — infix conversion and postfix evaluation
+- **Runnable examples** — every program is a separate `.c` file with sample output below
+
+## 🚀 Quick start
+
+You'll need GCC or Clang and a terminal.
+
+1. Clone or download this repository.
+2. Open a terminal in the project directory.
+3. Compile one program and run it:
+
+   ```sh
+   gcc BubbleSort.c -o BubbleSort
+   ./BubbleSort
+   ```
+
+To try another example, replace `BubbleSort.c` with its filename. Each file has its own `main` function, so compile **one source file at a time**.
+
+## 📚 Programs & sample output
+
+The examples show representative inputs and outputs. Values entered by the user appear after the program's prompts; interactive menus and prompt formatting may vary slightly by terminal.
 
 ### Sorting and basic algorithms
 
-#### `BubbleSort.c` — Bubble sort
+<details open>
+<summary><strong>Bubble sort</strong> · <code>BubbleSort.c</code></summary>
 
 ```text
 Enter number of element:5
@@ -32,7 +54,10 @@ Sorted Element:
 12 22 25 34 64
 ```
 
-#### `SelectionSort.c` — Selection sort
+</details>
+
+<details>
+<summary><strong>Selection sort</strong> · <code>SelectionSort.c</code></summary>
 
 ```text
 ENter number of element: 5
@@ -42,9 +67,12 @@ Sorted element:
 11222564
 ```
 
-This program prints the sorted values without separators.
+> The program prints sorted values without separators.
 
-#### `Fibonacci.c` — Fibonacci sequence
+</details>
+
+<details>
+<summary><strong>Fibonacci sequence</strong> · <code>Fibonacci.c</code></summary>
 
 ```text
 Enter number of terms:7
@@ -52,14 +80,20 @@ fibonacci series:
 0    1    1    2    3    5    8
 ```
 
-#### `factorial.c` — Recursive factorial
+</details>
+
+<details>
+<summary><strong>Recursive factorial</strong> · <code>factorial.c</code></summary>
 
 ```text
 Enter the value of n:5
 fact=120
 ```
 
-#### `TowerOfHanoi.c` — Tower of Hanoi
+</details>
+
+<details>
+<summary><strong>Tower of Hanoi</strong> · <code>TowerOfHanoi.c</code></summary>
 
 ```text
 Enter number of disks:3
@@ -72,7 +106,10 @@ move disk 2 from B to C
 move disk 1 from A to C
 ```
 
-#### `largest-Smallest.c` — Largest and smallest array values
+</details>
+
+<details>
+<summary><strong>Largest and smallest array values</strong> · <code>largest-Smallest.c</code></summary>
 
 ```text
 Enter size of an array: 5
@@ -82,7 +119,10 @@ Largest Element = 25
 Smallest Element = 2
 ```
 
-#### `swapUsingTwoPointer.c` — Swap values using pointers
+</details>
+
+<details>
+<summary><strong>Swap values using pointers</strong> · <code>swapUsingTwoPointer.c</code></summary>
 
 ```text
 Enter two numbers: 10 20
@@ -90,9 +130,12 @@ Before swap: 10 20
 After swap: 20 10
 ```
 
+</details>
+
 ### Linked lists, stacks, and queues
 
-#### `LinkedList.c` — Create and display a linked list
+<details>
+<summary><strong>Create and display a linked list</strong> · <code>LinkedList.c</code></summary>
 
 ```text
 Enter number of Nodes:3
@@ -102,7 +145,10 @@ Enter the data: 30
 10 ->20 ->30 ->NULL
 ```
 
-#### `InsertBeginningLinkedList.c` — Insert at the beginning of a linked list
+</details>
+
+<details>
+<summary><strong>Insert at the beginning of a linked list</strong> · <code>InsertBeginningLinkedList.c</code></summary>
 
 ```text
 Enter number of Nodes:3
@@ -116,7 +162,10 @@ After inserted
 5 ->10 ->20 ->30 ->NULL
 ```
 
-#### `insertionEndLinkedList.c` — Insert at the end of a linked list
+</details>
+
+<details>
+<summary><strong>Insert at the end of a linked list</strong> · <code>insertionEndLinkedList.c</code></summary>
 
 ```text
 Enter number of Nodes:3
@@ -130,7 +179,10 @@ After inserted
 10 ->20 ->30 ->40 ->NULL
 ```
 
-#### `InsertPositionLinkedList.c` — Insert at a position in a linked list
+</details>
+
+<details>
+<summary><strong>Insert at a position in a linked list</strong> · <code>InsertPositionLinkedList.c</code></summary>
 
 Positions are counted starting at 1.
 
@@ -147,9 +199,12 @@ After inserted
 10 ->15 ->20 ->30 ->NULL
 ```
 
-#### `stackPushPop.c` — Stack push, pop, and display
+</details>
 
-For example, choose push twice, display, pop, then exit:
+<details>
+<summary><strong>Stack: push, pop, and display</strong> · <code>stackPushPop.c</code></summary>
+
+For example, push `10` and `20`, display the stack, pop once, then exit:
 
 ```text
 10 Pushed into stack
@@ -160,7 +215,10 @@ Stack element:
 20 Popped from stack
 ```
 
-#### `Queue.c` — Linear queue operations
+</details>
+
+<details>
+<summary><strong>Linear queue operations</strong> · <code>Queue.c</code></summary>
 
 For example, enqueue `10` and `20`, display, dequeue, and display again:
 
@@ -170,7 +228,10 @@ Deleted: 10
 20
 ```
 
-#### `circularQueue.c` — Circular queue operations
+</details>
+
+<details>
+<summary><strong>Circular queue operations</strong> · <code>circularQueue.c</code></summary>
 
 For example, enqueue `42` and display:
 
@@ -178,41 +239,60 @@ For example, enqueue `42` and display:
 queue elements42
 ```
 
+</details>
+
 ### Expression conversion and evaluation
 
-#### `infixToPostfix.c` — Infix to postfix conversion
+<details>
+<summary><strong>Infix to postfix</strong> · <code>infixToPostfix.c</code></summary>
 
 ```text
 Enter infix expression:A+B*C
 Potfix Expressio = ABC*+
 ```
 
-#### `infixToPrefix.c` — Infix to prefix conversion
+</details>
+
+<details>
+<summary><strong>Infix to prefix</strong> · <code>infixToPrefix.c</code></summary>
 
 ```text
 enter infix exp:A+B*C
 Prefix Expression=+A*BC
 ```
 
-#### `evaluationOfPostfix.c` — Evaluate a postfix expression
+</details>
+
+<details>
+<summary><strong>Evaluate a postfix expression</strong> · <code>evaluationOfPostfix.c</code></summary>
 
 ```text
 Enter a valid postfix Expression:23+
 Result=5
 ```
 
-## Contributing
+</details>
 
-Contributions and corrections are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for the suggested workflow and review expectations.
+> **Learning note:** These programs are educational examples and generally expect valid, bounded input. Review each program's assumptions before adapting it for other uses.
 
-## Code of conduct
+## 🤝 Contributing
 
-Please help keep the project welcoming and respectful. See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+Contributions and corrections are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for the suggested workflow and review expectations.
 
-## Security
+## 💬 Code of conduct
+
+Help keep this project welcoming and respectful. See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+
+## 🔐 Security
 
 To report a security concern privately, follow the instructions in [SECURITY.md](SECURITY.md).
 
-## License
+## 📄 License
 
-This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+This project is distributed under the MIT License. See [LICENSE](LICENSE) for details.
+
+---
+
+<div align="center">
+Made for learning, practicing, and sharing 🧩
+</div>
