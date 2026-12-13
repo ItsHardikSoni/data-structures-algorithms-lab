@@ -10,6 +10,8 @@ Learn by exploring standalone examples of classic algorithms, data structures, a
 ![License](https://img.shields.io/badge/license-MIT-2ea44f?style=flat)
 ![Subject](https://img.shields.io/badge/subject-DSA-7b61ff?style=flat)
 ![Beginner Friendly](https://img.shields.io/badge/level-beginner%20friendly-brightgreen?style=flat)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
 
 </div>
 
@@ -31,11 +33,11 @@ You'll need GCC or Clang and a terminal.
 3. Compile one program and run it:
 
    ```sh
-   gcc BubbleSort.c -o BubbleSort
+   gcc sec/BubbleSort.c -o BubbleSort
    ./BubbleSort
    ```
 
-To try another example, replace `BubbleSort.c` with its filename. Each file has its own `main` function, so compile **one source file at a time**.
+To try another example, replace `sec/BubbleSort.c` with a source file from `sec/`. Each file has its own `main` function, so compile **one source file at a time**.
 
 ## 📚 Programs & sample output
 
@@ -44,7 +46,7 @@ The examples show representative inputs and outputs. Values entered by the user 
 ### Sorting and basic algorithms
 
 <details open>
-<summary><strong>Bubble sort</strong> · <code>BubbleSort.c</code></summary>
+<summary><strong>Bubble sort</strong> · <code>sec/BubbleSort.c</code></summary>
 
 ```text
 Enter number of element:5
@@ -57,7 +59,7 @@ Sorted Element:
 </details>
 
 <details>
-<summary><strong>Selection sort</strong> · <code>SelectionSort.c</code></summary>
+<summary><strong>Selection sort</strong> · <code>sec/SelectionSort.c</code></summary>
 
 ```text
 ENter number of element: 5
@@ -72,7 +74,7 @@ Sorted element:
 </details>
 
 <details>
-<summary><strong>Fibonacci sequence</strong> · <code>Fibonacci.c</code></summary>
+<summary><strong>Fibonacci sequence</strong> · <code>sec/Fibonacci.c</code></summary>
 
 ```text
 Enter number of terms:7
@@ -83,7 +85,7 @@ fibonacci series:
 </details>
 
 <details>
-<summary><strong>Recursive factorial</strong> · <code>factorial.c</code></summary>
+<summary><strong>Recursive factorial</strong> · <code>sec/factorial.c</code></summary>
 
 ```text
 Enter the value of n:5
@@ -93,7 +95,7 @@ fact=120
 </details>
 
 <details>
-<summary><strong>Tower of Hanoi</strong> · <code>TowerOfHanoi.c</code></summary>
+<summary><strong>Tower of Hanoi</strong> · <code>sec/TowerOfHanoi.c</code></summary>
 
 ```text
 Enter number of disks:3
@@ -109,7 +111,7 @@ move disk 1 from A to C
 </details>
 
 <details>
-<summary><strong>Largest and smallest array values</strong> · <code>largest-Smallest.c</code></summary>
+<summary><strong>Largest and smallest array values</strong> · <code>sec/largest-Smallest.c</code></summary>
 
 ```text
 Enter size of an array: 5
@@ -122,7 +124,7 @@ Smallest Element = 2
 </details>
 
 <details>
-<summary><strong>Swap values using pointers</strong> · <code>swapUsingTwoPointer.c</code></summary>
+<summary><strong>Swap values using pointers</strong> · <code>sec/swapUsingTwoPointer.c</code></summary>
 
 ```text
 Enter two numbers: 10 20
@@ -135,7 +137,7 @@ After swap: 20 10
 ### Linked lists, stacks, and queues
 
 <details>
-<summary><strong>Create and display a linked list</strong> · <code>LinkedList.c</code></summary>
+<summary><strong>Create and display a linked list</strong> · <code>sec/LinkedList.c</code></summary>
 
 ```text
 Enter number of Nodes:3
@@ -148,7 +150,7 @@ Enter the data: 30
 </details>
 
 <details>
-<summary><strong>Insert at the beginning of a linked list</strong> · <code>InsertBeginningLinkedList.c</code></summary>
+<summary><strong>Insert at the beginning of a linked list</strong> · <code>sec/InsertBeginningLinkedList.c</code></summary>
 
 ```text
 Enter number of Nodes:3
@@ -165,7 +167,7 @@ After inserted
 </details>
 
 <details>
-<summary><strong>Insert at the end of a linked list</strong> · <code>insertionEndLinkedList.c</code></summary>
+<summary><strong>Insert at the end of a linked list</strong> · <code>sec/insertionEndLinkedList.c</code></summary>
 
 ```text
 Enter number of Nodes:3
@@ -182,7 +184,7 @@ After inserted
 </details>
 
 <details>
-<summary><strong>Insert at a position in a linked list</strong> · <code>InsertPositionLinkedList.c</code></summary>
+<summary><strong>Insert at a position in a linked list</strong> · <code>sec/InsertPositionLinkedList.c</code></summary>
 
 Positions are counted starting at 1.
 
@@ -202,7 +204,7 @@ After inserted
 </details>
 
 <details>
-<summary><strong>Stack: push, pop, and display</strong> · <code>stackPushPop.c</code></summary>
+<summary><strong>Stack: push, pop, and display</strong> · <code>sec/stackPushPop.c</code></summary>
 
 For example, push `10` and `20`, display the stack, pop once, then exit:
 
@@ -218,7 +220,7 @@ Stack element:
 </details>
 
 <details>
-<summary><strong>Linear queue operations</strong> · <code>Queue.c</code></summary>
+<summary><strong>Linear queue operations</strong> · <code>sec/Queue.c</code></summary>
 
 For example, enqueue `10` and `20`, display, dequeue, and display again:
 
@@ -231,7 +233,7 @@ Deleted: 10
 </details>
 
 <details>
-<summary><strong>Circular queue operations</strong> · <code>circularQueue.c</code></summary>
+<summary><strong>Circular queue operations</strong> · <code>sec/circularQueue.c</code></summary>
 
 For example, enqueue `42` and display:
 
@@ -244,7 +246,7 @@ queue elements42
 ### Expression conversion and evaluation
 
 <details>
-<summary><strong>Infix to postfix</strong> · <code>infixToPostfix.c</code></summary>
+<summary><strong>Infix to postfix</strong> · <code>sec/infixToPostfix.c</code></summary>
 
 ```text
 Enter infix expression:A+B*C
@@ -254,7 +256,7 @@ Potfix Expressio = ABC*+
 </details>
 
 <details>
-<summary><strong>Infix to prefix</strong> · <code>infixToPrefix.c</code></summary>
+<summary><strong>Infix to prefix</strong> · <code>sec/infixToPrefix.c</code></summary>
 
 ```text
 enter infix exp:A+B*C
@@ -264,7 +266,7 @@ Prefix Expression=+A*BC
 </details>
 
 <details>
-<summary><strong>Evaluate a postfix expression</strong> · <code>evaluationOfPostfix.c</code></summary>
+<summary><strong>Evaluate a postfix expression</strong> · <code>sec/evaluationOfPostfix.c</code></summary>
 
 ```text
 Enter a valid postfix Expression:23+

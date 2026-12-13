@@ -1,0 +1,10 @@
+# C compiler output
+*.o
+*.obj
+*.out
+a.out
+/BubbleSort
+*.dSYM/
+
+# macOS
+.DS_Store
