@@ -6,10 +6,10 @@
 
 Learn by exploring standalone examples of classic algorithms, data structures, and expression evaluation.
 
-![Language](https://img.shields.io/badge/language-C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![License](https://img.shields.io/badge/license-MIT-2ea44f?style=for-the-badge)
-![Subject](https://img.shields.io/badge/subject-DSA-7b61ff?style=for-the-badge)
-![Beginner Friendly](https://img.shields.io/badge/level-beginner%20friendly-brightgreen?style=for-the-badge)
+![Language](https://img.shields.io/badge/language-C-00599C?style=flat&logo=c&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-2ea44f?style=flat)
+![Subject](https://img.shields.io/badge/subject-DSA-7b61ff?style=flat)
+![Beginner Friendly](https://img.shields.io/badge/level-beginner%20friendly-brightgreen?style=flat)
 
 </div>
 
