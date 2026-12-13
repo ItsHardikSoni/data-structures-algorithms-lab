@@ -11,7 +11,7 @@ Learn by exploring standalone examples of classic algorithms, data structures, a
 ![Subject](https://img.shields.io/badge/subject-DSA-7b61ff?style=flat)
 ![Beginner Friendly](https://img.shields.io/badge/level-beginner%20friendly-brightgreen?style=flat)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg)](CONTRIBUTING.md)
-![GitHub Repo Size](https://img.shields.io/github/repo-size/ItsHardikSoni/dsa-lab-programs)
+![GitHub Repo Size](https://img.shields.io/github/repo-size/ItsHardikSoni/data-structures-algorithms-lab)
 ![Data Structures](https://img.shields.io/badge/Data%20Structures-Algorithms-blue?style=flat)
 ![Algorithms](https://img.shields.io/badge/Algorithms-Implementation-orange?style=flat)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=flat)
